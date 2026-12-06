@@ -4,6 +4,7 @@ import './App.css'
 type Language = 'fr' | 'en'
 
 const emailAddress = 'contact-us@ingenium-recrutement.fr'
+const logoUrl = `${import.meta.env.BASE_URL}ingenium-mark.png`
 
 const metadata = {
   fr: {
@@ -190,7 +191,7 @@ function App() {
       </a>
       <header className="site-header">
         <a className="brand" href="#accueil" aria-label="Ingenium Recrutement — accueil">
-          <img src="/ingenium-mark.png" alt="" width="42" height="42" />
+          <img src={logoUrl} alt="" width="42" height="42" />
           <span className="brand-wordmark">
             <span>INGENIUM</span>
             <span>RECRUTEMENT</span>
@@ -256,7 +257,7 @@ function App() {
             <div className="hero-orbit orbit-outer" />
             <div className="hero-orbit orbit-middle" />
             <div className="hero-orbit orbit-inner" />
-            <img className="hero-mark" src="/ingenium-mark.png" alt="" />
+            <img className="hero-mark" src={logoUrl} alt="" />
             <span className="hero-coordinate coordinate-top">TALENT <b>×</b> EXPERTISE</span>
             <span className="hero-coordinate coordinate-bottom">INGENIUM · FRANCE</span>
             <span className="hero-spark spark-one" />
@@ -304,7 +305,7 @@ function App() {
                 </article>
               ))}
             </div>
-            <img className="expertise-watermark" src="/ingenium-mark.png" alt="" />
+            <img className="expertise-watermark" src={logoUrl} alt="" />
           </div>
         </section>
 
@@ -345,7 +346,7 @@ function App() {
               <a className="contact-email" href={`mailto:${emailAddress}`}>{emailAddress}</a>
             </div>
             <div className="contact-aside">
-              <img src="/ingenium-mark.png" alt="" width="76" height="76" />
+              <img src={logoUrl} alt="" width="76" height="76" />
               <span>{text.location}</span>
             </div>
           </div>
@@ -355,7 +356,7 @@ function App() {
       <footer className="site-footer">
         <div className="section-wrap footer-main">
           <a className="brand footer-brand" href="#accueil" aria-label="Ingenium Recrutement — accueil">
-            <img src="/ingenium-mark.png" alt="" width="38" height="38" />
+            <img src={logoUrl} alt="" width="38" height="38" />
             <span className="brand-wordmark">
               <span>INGENIUM</span>
               <span>RECRUTEMENT</span>
