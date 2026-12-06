@@ -1,0 +1,80 @@
+:root {
+  font-family: Aptos, 'Segoe UI', sans-serif;
+  color: #242126;
+  background: #f8f6f3;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --burgundy: #501d36;
+  --plum: #806078;
+  --rose-grey: #e8e0e2;
+  --ivory: #f8f6f3;
+  --graphite: #242126;
+  --muted: #71696d;
+  --heading-font: 'Aptos Display', Aptos, 'Segoe UI', sans-serif;
+  --page-gutter: clamp(24px, 7.2vw, 112px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+body,
+button,
+a {
+  font-family: Aptos, 'Segoe UI', sans-serif;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  color: white;
+  background: var(--burgundy);
+}
+
+:focus-visible {
+  outline: 3px solid #b7839c;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
