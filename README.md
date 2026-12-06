@@ -24,7 +24,7 @@ The production files are written to `dist`. GitHub Actions deploys that director
 
 1. Push this repository to GitHub.
 2. In the repository settings, enable Pages and select **GitHub Actions** as the source.
-3. Configure the DNS records for `ongenium-recrutement.fr` with your domain provider using GitHub Pages’ current custom-domain instructions.
+3. Configure the DNS records for `ingenium-recrutement.fr` with your domain provider using GitHub Pages’ current custom-domain instructions.
 4. After GitHub verifies the domain, enable HTTPS in the Pages settings.
 
 No DNS changes are made by this project. The address `contact-us@ingenium-recrutement.fr` is a provisional contact taken from the concept deck; confirm or replace it before launch. Founder biographies, portraits, and legal details also need to be completed. See [ingenium-website.spec](./ingenium-website.spec).

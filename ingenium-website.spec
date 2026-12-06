@@ -34,12 +34,12 @@ The site is a single responsive page with anchored navigation:
 - Email-only contact; no form, account, database, or custom back end.
 - No analytics or advertising trackers are included.
 - GitHub Actions workflow builds and deploys the static site to GitHub Pages when changes are pushed to `main`.
-- Custom domain provided: `ongenium-recrutement.fr`. `public/CNAME` is configured with this exact spelling; DNS has not been changed.
+- Custom domain provided: `ingenium-recrutement.fr`. `public/CNAME` is configured with this exact spelling; DNS has not been changed.
 
 ## Content still to confirm before launch
 
 - **Email:** the deck's `contact-us@ingenium-recrutement.fr` is used as a provisional `mailto:` destination. Confirm that this address exists and should be public, or replace it.
-- **Domain spelling:** confirm `ongenium-recrutement.fr` is intentional; it differs from the Ingenium brand spelling.
+- **Domain spelling:** confirm `ingenium-recrutement.fr` is intentional; it differs from the Ingenium brand spelling.
 - **Founders:** provide Julien and Wael's biographies, expertise, portraits, and any professional profile links.
 - **Expertise:** confirm the software-related areas listed on the page and add or remove any specialties.
 - **Legal notice:** supply the registered company name, legal form, address, SIREN/SIRET, publication director, and other required company notices.
